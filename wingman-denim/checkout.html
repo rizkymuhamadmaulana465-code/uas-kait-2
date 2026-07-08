@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout - Wingman Denim</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Wing<span>man</span> Denim</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Katalog</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="checkout.html" id="cart-icon">🛒 <span id="cart-count">0</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="checkout-section">
+    <div class="container">
+      <h2>Checkout</h2>
+      <div id="cart-items">
+        <!-- Keranjang akan muncul di sini -->
+      </div>
+      <div id="total-price">Total: Rp0</div>
+
+      <form id="checkout-form">
+        <h3>Informasi Pengiriman</h3>
+        <input type="text" name="name" placeholder="Nama Lengkap" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <input type="text" name="address" placeholder="Alamat Lengkap" required />
+        <input type="text" name="phone" placeholder="No. HP" required />
+
+        <h3>Metode Pembayaran</h3>
+        <select name="payment" required>
+          <option value="">Pilih Metode</option>
+          <option value="midtrans">Midtrans (Dummy)</option>
+          <option value="xendit">Xendit (Dummy)</option>
+          <option value="paypal">PayPal (Dummy)</option>
+        </select>
+
+        <button type="submit" class="btn">Bayar Sekarang</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Wingman Denim. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

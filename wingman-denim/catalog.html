@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Katalog Produk - Wingman Denim</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Wing<span>man</span> Denim</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Katalog</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="checkout.html" id="cart-icon">🛒 <span id="cart-count">0</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="catalog-section">
+    <div class="container">
+      <h2>Katalog Wingman Denim</h2>
+      <p class="section-sub">10 lot tersedia · 14oz—23oz · Selvedge Indonesia &amp; Jepang</p>
+
+      <!-- Search & Filter -->
+      <div class="filters">
+        <input type="text" id="search-input" placeholder="Cari model (mis. Sherman, Hellcat)..." />
+        <select id="category-filter">
+          <option value="">Semua Asal Kain</option>
+          <option value="indonesia">Selvedge Indonesia</option>
+          <option value="japan">Kain Jepang</option>
+        </select>
+        <select id="price-filter">
+          <option value="">Harga: Semua</option>
+          <option value="0-1200000">Di bawah Rp1.200.000</option>
+          <option value="1200000-1600000">Rp1.200.000 - Rp1.600.000</option>
+          <option value="1600000+">Di atas Rp1.600.000</option>
+        </select>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="product-list" class="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Modal Detail Produk -->
+  <div id="product-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img id="modal-image" src="" alt="" />
+      <h3 id="modal-name"></h3>
+      <p id="modal-category"></p>
+      <p id="modal-price"></p>
+      <p id="modal-desc"></p>
+      <button id="add-to-cart-btn" class="btn">Tambah ke Keranjang</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Wingman Denim. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
